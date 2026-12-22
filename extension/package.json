@@ -13,7 +13,7 @@
     "@repoowl/shared": "0.1.0",
     "libsodium-wrappers": "^0.8.4",
     "react": "^19.0.0",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.1.0",
